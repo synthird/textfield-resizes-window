@@ -9,7 +9,7 @@ Resize a GUI window using textfields/textboxes.
 - [FlatLaf](https://formdev.com/flatlaf/)
 - [Packr](https://github.com/libgdx/packr) (From v1.4.0 to v1.6.0)
 
-## Download/Installation
+## Installation
 
 ### Windows
 
