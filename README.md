@@ -56,6 +56,7 @@ sudo apt install ./textfield-resizes-window_1.10.0_amd64.deb
 ## Running the source code
 
 1. Download a [JDK](https://whichjdk.com/) if you haven't already.
+    - **Recommended:** Use [Eclipse Adoptium Temurin JDK](https://adoptium.net/) version 25 or over since that is what is used for this project.
 2. Clone this repository.
 3. Go into your cloned repository in the terminal.
 4. Run the command:
