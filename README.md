@@ -4,7 +4,7 @@ Resize a GUI window using textfields/textboxes.
 
 ![Textfield resizes window dark mode.](https://github.com/user-attachments/assets/2c25fca9-da65-44a6-b006-be91197406d7)
 
-## Third-party libraries used
+## Built with
 
 - [FlatLaf](https://formdev.com/flatlaf/)
 - [Packr](https://github.com/libgdx/packr) (From v1.4.0 to v1.6.0)
