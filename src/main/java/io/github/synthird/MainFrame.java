@@ -100,7 +100,7 @@ public class MainFrame extends JFrame {
 		});
 		removeIconButton.setEnabled(false);
 
-		// Change window title label panel
+		// Change window title panel
 		JPanel changeWindowTitleLabelPanel = setUpPanel(3);
 
 		setUpLabel("Change window title:", changeWindowTitleLabelPanel).addMouseListener(new MouseAdapter() {
