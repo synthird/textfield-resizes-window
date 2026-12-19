@@ -101,9 +101,9 @@ public class MainFrame extends JFrame {
 		removeIconButton.setEnabled(false);
 
 		// Change window title panel
-		JPanel changeWindowTitleLabelPanel = setUpPanel(3);
+		JPanel changeWindowTitlePanel = setUpPanel(3);
 
-		setUpLabel("Change window title:", changeWindowTitleLabelPanel).addMouseListener(new MouseAdapter() {
+		setUpLabel("Change window title:", changeWindowTitlePanel).addMouseListener(new MouseAdapter() {
 			@Override
 			public void mouseClicked(MouseEvent e) {
 				focusTextfield(changeWindowTitle);
@@ -124,7 +124,7 @@ public class MainFrame extends JFrame {
 			}
 		});
 
-		changeWindowTitleLabelPanel.add(changeWindowTitle);
+		changeWindowTitlePanel.add(changeWindowTitle);
 
 		// Resizable checkbox panel
 		JPanel resizablePanel = setUpPanel(4);
