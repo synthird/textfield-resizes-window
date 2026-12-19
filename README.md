@@ -2,7 +2,7 @@
 
 Resize a GUI window using textfields/textboxes.
 
-![Textfield resizes window dark mode.](https://github.com/user-attachments/assets/2c25fca9-da65-44a6-b006-be91197406d7)
+![Textfield resizes window dark mode.](https://github.com/user-attachments/assets/8edbf45e-42bb-4f38-ac1a-a26f7728cf2c)
 
 ## Built with
 
