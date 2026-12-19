@@ -100,19 +100,15 @@ public class MainFrame extends JFrame {
 		});
 		removeIconButton.setEnabled(false);
 
-		// Change window title label panel
-		JPanel changeWindowTitleLabelPanel = setUpPanel(3);
+		// Change window title panel
+		JPanel changeWindowTitlePanel = setUpPanel(3);
 
-		setUpLabel("Change window title", changeWindowTitleLabelPanel).addMouseListener(new MouseAdapter() {
+		setUpLabel("Change window title:", changeWindowTitlePanel).addMouseListener(new MouseAdapter() {
 			@Override
 			public void mouseClicked(MouseEvent e) {
 				focusTextfield(changeWindowTitle);
 			}
 		});
-
-		// Change window title textfield panel
-		JPanel changeWindowTitlePanel = setUpPanel(4);
-		changeWindowTitlePanel.setLocation(changeWindowTitlePanel.getX(), changeWindowTitlePanel.getY() - 15);
 
 		changeWindowTitle = new JTextField(25);
 		changeWindowTitle.addKeyListener(new KeyAdapter() {
@@ -131,8 +127,7 @@ public class MainFrame extends JFrame {
 		changeWindowTitlePanel.add(changeWindowTitle);
 
 		// Resizable checkbox panel
-		JPanel resizablePanel = setUpPanel(5);
-		resizablePanel.setLocation(resizablePanel.getX(), resizablePanel.getY() - 20);
+		JPanel resizablePanel = setUpPanel(4);
 
 		JCheckBox resizable = setUpCheckBox("Resize with mouse and maximize/restore button");
 		resizable.addActionListener(e -> setResizable(!isResizable()));
@@ -140,8 +135,7 @@ public class MainFrame extends JFrame {
 		resizablePanel.add(resizable);
 
 		// Toggle between light and dark mode panel
-		JPanel darkModePanel = setUpPanel(6);
-		darkModePanel.setLocation(darkModePanel.getX(), darkModePanel.getY() - 28);
+		JPanel darkModePanel = setUpPanel(5);
 
 		JCheckBox darkMode = setUpCheckBox("Dark mode");
 		darkMode.addActionListener(e -> {
@@ -157,8 +151,7 @@ public class MainFrame extends JFrame {
 		darkModePanel.add(darkMode);
 
 		// Resize & exit buttons panel
-		JPanel bottomButtonsPanel = setUpPanel(7);
-		bottomButtonsPanel.setLocation(bottomButtonsPanel.getX(), bottomButtonsPanel.getY() - 35);
+		JPanel bottomButtonsPanel = setUpPanel(6);
 
 		setUpButton("Resize", bottomButtonsPanel).addActionListener(e -> changeWindowSize());
 		setUpButton("Exit", bottomButtonsPanel).addActionListener(e -> System.exit(0));
