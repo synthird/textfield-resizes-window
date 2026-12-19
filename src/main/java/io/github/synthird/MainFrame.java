@@ -40,7 +40,7 @@ public class MainFrame extends JFrame {
 	String appPath = System.getProperty("jpackage.app-path");
 
 	// Default window size
-	int widthSize = 482,
+	int widthSize = 514,
 			heightSize = 283;
 
 	public MainFrame() {
