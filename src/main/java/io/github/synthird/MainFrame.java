@@ -110,10 +110,6 @@ public class MainFrame extends JFrame {
 			}
 		});
 
-		// Change window title textfield panel
-		JPanel changeWindowTitlePanel = setUpPanel(4);
-		changeWindowTitlePanel.setLocation(changeWindowTitlePanel.getX(), changeWindowTitlePanel.getY() - 15);
-
 		changeWindowTitle = new JTextField(25);
 		changeWindowTitle.addKeyListener(new KeyAdapter() {
 			@Override
@@ -128,7 +124,7 @@ public class MainFrame extends JFrame {
 			}
 		});
 
-		changeWindowTitlePanel.add(changeWindowTitle);
+		changeWindowTitleLabelPanel.add(changeWindowTitle);
 
 		// Resizable checkbox panel
 		JPanel resizablePanel = setUpPanel(5);
