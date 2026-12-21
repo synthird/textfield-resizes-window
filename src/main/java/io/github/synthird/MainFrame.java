@@ -49,6 +49,7 @@ public class MainFrame extends JFrame {
 		fileChooser.setDialogTitle("Set icon");
 		fileChooser.putPlatformProperty(SystemFileChooser.WINDOWS_FILE_NAME_LABEL, "Set icon to:");
 		fileChooser.setApproveButtonText("Choose icon");
+		fileChooser.setAcceptAllFileFilterUsed(false);
 		fileChooser.setFileFilter(new FileNameExtensionFilter("png or jpg", "png", "jpg"));
 
 		// Width panel
