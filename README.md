@@ -51,6 +51,7 @@ sudo apt install ./textfield-resizes-window_1.11.0_amd64.deb
 ### Any operating system (Executing the jar file)
 
 1. Download a [JDK](https://whichjdk.com/) if you haven't already.
+    - **Recommended:** Use [Eclipse Adoptium Temurin JDK](https://adoptium.net/) version 25 or over since that is what is used for this project.
 2. Download the ```jar``` file from the [releases page](https://github.com/Synthird/textfield-resizes-window/releases/latest).
 3. Execute the jar file.
 
