@@ -3,5 +3,6 @@
 --app-version 1.11.0
 --vendor Synthird
 --icon icon.png
+--license-file LICENSE
 --main-jar textfield-resizes-window-1.11.0-jar-with-dependencies.jar
 --linux-shortcut

@@ -3,6 +3,7 @@
 --app-version 1.11.0
 --vendor Synthird
 --icon icon.ico
+--license-file LICENSE
 --win-dir-chooser
 --win-shortcut
 --win-menu
