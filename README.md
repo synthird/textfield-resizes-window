@@ -1,6 +1,6 @@
 # Textfield resizes window
 
-Resize a GUI window using its textfields.
+Resize a GUI window using its textfields, and be able to change the window title and icon.
 
 ![Textfield resizes window dark mode.](https://github.com/user-attachments/assets/8edbf45e-42bb-4f38-ac1a-a26f7728cf2c)
 
